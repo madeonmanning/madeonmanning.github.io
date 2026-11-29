@@ -59,8 +59,7 @@ function Events() {
       link: 'https://form.jotform.com/262878492731066',
       linkText: 'Order Here'
     },*/
-    {
-      id: 2,
+      /*id: 2,
       image: '/events-porchpickup-nov.jpg',
       date: 'November 25, 2026',
       time: '9:00 AM',
@@ -78,6 +77,16 @@ function Events() {
       description: 'Celebrate Small Business Saturday by shopping local from home!',
       link: 'https://madeonmanning.square.site/',
       linkText: 'Order Here'
+    } */
+     {
+      id: 3,
+      image: '/events-mom-logo.jpg',
+      date: 'On-Going',
+      time: 'Online',
+      title: 'Shop Made on Manning',
+      description: 'Browse and purchase some of our items that are available throughout the year! Orders are generally available within 24 hours of purchase.',
+      link: 'https://madeonmanning.square.site/',
+      linkText: 'Shop Here'
     },
     {
       id: 4,
