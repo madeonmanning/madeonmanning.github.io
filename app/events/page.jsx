@@ -89,16 +89,6 @@ function Events() {
       linkText: 'Shop Here'
     },
     {
-      id: 4,
-      image: '/events-porchpickup-deccookies.jpg',
-      date: 'December 11, 2026',
-      time: '9:00 AM',
-      title: 'Cookie Box Pickup',
-      description: 'Whether you are hosting a holiday gathering, gifting to friends and neighbors, or just treating your own family, these boxes are packed with handcrafted seasonal favorites.',
-      link: '#',
-      linkText: 'Orders Closed'
-    },
-    {
       id: 5,
       image: '/events-porchpickup-deccookies.jpg',
       date: 'December 21, 2026',
@@ -115,8 +105,8 @@ function Events() {
       time: '9:00 AM',
       title: 'Cinnamon Roll Pickup',
       description: 'Order in advance and pick up fresh-baked cinnamona rolls for your holiday event(s).',
-      link: 'https://docs.google.com/forms/d/e/1FAIpQLSd6ZaGnXO23-DbtvCsMLPDkLnzlUrLhrPBXUMVYizCfZP-x-Q/viewform?usp=header',
-      linkText: 'Order Here'
+      link: '#',
+      linkText: 'Orders Closed'
     },
     /*{
       id: 4,
